@@ -1,0 +1,54 @@
+.switcherWrap {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 10px 16px;
+  background: linear-gradient(180deg, rgba(246, 249, 253, 0.96), rgba(246, 249, 253, 0.72));
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid rgba(34, 57, 92, 0.08);
+}
+
+.switcher {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: inline-grid;
+  grid-auto-flow: column;
+  gap: 6px;
+  background: #e3ebf7;
+  border: 1px solid #d1dbee;
+  border-radius: 999px;
+  padding: 4px;
+}
+
+.switcher button {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: transparent;
+  color: #395782;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.switcher .active {
+  background: #ffffff;
+  color: #1e395e;
+  box-shadow: 0 5px 12px rgba(24, 45, 80, 0.14);
+}
+
+@media (max-width: 640px) {
+  .switcherWrap {
+    padding: 8px 10px;
+  }
+
+  .switcher {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .switcher button {
+    font-size: 0.8rem;
+    padding: 8px 10px;
+  }
+}

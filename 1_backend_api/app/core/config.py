@@ -28,6 +28,10 @@ class Settings(BaseSettings):
 
     openai_api_key: str | None = None
     openai_model: str = "gpt-4o-mini"
+    proctor_judge_enabled: bool = True
+    proctor_judge_model: str = "gpt-4o-mini"
+    proctor_judge_timeout_seconds: float = 15.0
+    proctor_judge_temperature: float = 0.2
     qdrant_url: str | None = "http://localhost:6333"
     chroma_persist_dir: str = "./.chroma"
 
